@@ -39,7 +39,7 @@ export const vaccs: VACC[] = [
     {
         name: "Maghreb vACC",
         logoUri: "",
-        websiteUrl: "https://www.vatsim.ma/"
+        websiteUrl: "https://magvacc.net"
     },
     {
         name: "North East Africa vACC",
